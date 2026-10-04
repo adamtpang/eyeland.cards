@@ -79,9 +79,14 @@ def refresh():
     imported = re.search(r"Import:\s*([\d.]+)\s*([\d:]+\s*[AP]M)", overview)
     lineup = overview[overview.find("Tactic"):overview.find("WHOLE CLUB")]
     xi = re.findall(r"\n(\d{2})\n([A-Z]{2,3})\n(?:\+\+\n)?([^\n]+)\n\2", lineup)
-    cdp.call("Page.navigate", {"url": "https://www.futbin.com/27/my-club/club-players"}, session=sid)
-    time.sleep(7)
-    rows = json.loads(evaluate(cdp, sid, ROWS_JS) or "[]")
+    rows = []
+    for page in range(1, 10):  # FUTBIN shows 50 players a page
+        cdp.call("Page.navigate", {"url": f"https://www.futbin.com/27/my-club/club-players?page={page}"}, session=sid)
+        time.sleep(7)
+        new = [r for r in json.loads(evaluate(cdp, sid, ROWS_JS) or "[]") if r not in rows]
+        if not new:
+            break
+        rows += new
     spots = json.loads(evaluate(cdp, sid, SPOT_JS % json.dumps([r["spot"] for r in rows if r["spot"]]), wait=True) or "{}")
     players = []
     for r in rows:
