@@ -72,3 +72,8 @@ game/research/*-transcript.md
 .env*
 eafc/sbc/club_meta.json
 eafc/sbc/club-meta.md
+
+# Private local agent transcripts (never commit or deploy)
+docs/grokbot/
+docs/sessions/
+SESSION_DIGEST.md

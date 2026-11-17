@@ -14,3 +14,8 @@ eafc/
 wizard101/
 company/
 .claude/
+
+# Private local agent transcripts (never commit or deploy)
+docs/grokbot/
+docs/sessions/
+SESSION_DIGEST.md
