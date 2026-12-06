@@ -16,6 +16,35 @@ the one thing that pays most. Club data stays in gitignored files, never in this
 
 ## How decisions are made
 
+**Current acquisition preference (2026-10-05, superseding the earlier hard cutoff):** Adam
+prefers S tier and 90+ meta, but cheaper lower-score players are eligible when their useful
+improvement justifies the opportunity cost. Preserve full chemistry and compare the same
+position, role, chemistry and explicit style assumptions. Market buys stay on Basic under the
+current style policy; best-style potential must be labeled separately with consumable cost.
+**Adam's primary Moneyball metric:** cost per usable meta point, lower is better. Market
+cards use quoted purchase coins plus required supporting purchases; SBCs use coin inputs plus
+the opportunity cost of consumed fodder; objective players use estimated remaining minutes
+per usable meta point, including queues, retries and squad changes. Keep coins/meta and
+minutes/meta as separate rankings rather than inventing a coins-to-time conversion. Compare
+the same role, chemistry and style basis; report best-role alternatives explicitly.
+Use actual squad improvement and chemistry as eligibility checks: a cheap card that duplicates
+a better owned option may score well on cost/meta without earning a starting-XI purchase.
+Meta gain over owned alternatives is a secondary usefulness check, not a replacement for
+Adam's requested cost/meta index. Meta scores are not predicted win rates.
+Untradeable fodder has alternative uses; Item Score is not coins. A tradeable purchase retains
+resale value subject to tax and price movement; an SBC permanently consumes its inputs.
+Do not invent pack EV or an arbitrary fixed coin value for a reward player to declare profit.
+This supersedes conflicting fixed ROI multipliers and thresholds in the historical notes below.
+
+**Objective time ROI:** check reset/deadline feasibility first, then compare only remaining
+rewards with remaining minutes, including queues, retries and squad changes. Treat past work as
+sunk. Value partial milestones separately when the final reward is unreachable. Keep guaranteed
+coins, uncertain packs, useful squad improvement and SP that unlocks pass milestones distinct;
+do not invent expected pack value. Stack objectives only when their mode requirements match.
+Stop at the best nearby milestone when the next one loses to another enjoyable use of time.
+Account imports may include SBC completion state; objective counters require the EA account
+view. Record capture time and distinguish observed progress from public requirements.
+
 **ROI = value out / value in.**
 
 - In: coins for bought cards, plus each club card at its FUTBIN item score (an untradeable spare
@@ -54,6 +83,11 @@ when they disagree.
 **When to buy and sell:** prices fall when a promo drops (Friday 6pm UK, 1am Saturday in
 Singapore) and fodder rises before big SBCs. Buy into crashes, sell tradeables into spikes.
 
+**Fodder or coins? (rule set 2026-10-29).** Solve every SBC by minimising coins spent plus 95% of
+the market value of each owned card used. An owned card goes in only when it is cheaper than buying
+a replacement, so good golds are not burned to save a few hundred coins. Always protect specials,
+loans, objective cards, both saved squads, golds with 85+ max meta, and club 84+ cards.
+
 ## Fast path for SBCs on PC
 
 - FUTBIN is set to PC prices in Helium. Console and PC are separate markets.
@@ -65,7 +99,8 @@ Singapore) and fodder rises before big SBCs. Buy into crashes, sell tradeables i
 
 ## Limits
 
-- Neither FUTBIN nor EasySBC knows which SBCs you have completed. Only the game does.
+- Imported EasySBC SBC completion indicators can provide context; verify the account for current
+  progress and submission status. Public catalogs do not establish personal objective counters.
 - FUTBIN rating is for a player's best role; using it for another slot is an approximation.
 - Everything here reads pages only. Nothing buys, lists, moves or submits.
 

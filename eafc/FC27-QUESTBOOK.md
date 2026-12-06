@@ -1,13 +1,53 @@
 # FC 27 Solo Speedrun Questbook
 
-Updated 2026-10-04. Solo play: Squad Battles, objectives, SBCs, Season Pass. Rules: no buying
-players to play with, only SBC or objective fodder; full chemistry; no loans in the XI; only
+## Current priority override — 6 October 2026
+
+**Latest steering:** Player Career is parked. Choose Squad Battles and unfinished Campaign
+objectives. Meerveld permits SB; Ultimate Gauntlet1 requires its own event. Use the private
+[overlapping campaign route](../knowledge-private/eafc/CAMPAIGN-ROUTE-2026-10-06.md).
+
+Today's public catalogue is checked; fresh account counters are unavailable because the
+dedicated Helium EA Web App is logged out. Public completion indicators must not be treated
+as personal progress. This section supersedes conflicting historical instructions below.
+Detailed daily decisions and evidence stay private:
+[6 October questbook](../knowledge-private/eafc/QUESTBOOK-2026-10-06.md).
+
+Order: check earned rewards -> free squad corrections and affordable weak-position improvements
+-> unfinished Player Career weekly -> comfortable Squad Battles/nearby reward threshold with
+eligible objectives stacked -> surplus duplicate recycling. Manager Live/Career are optional
+pass routes if still offered and unclaimed. Keep completed Rush and SBC groups excluded; keep
+World Class parked. Do not infer weekly resets from a new local calendar day.
+
+New3x79+ Upgrade uses10gold players for3untradeable79+ cards; conditional surplus outlet,
+not proven positive pack ROI. Refreshed83+is optional with expendable duplicates; do not spend
+because of expiry. Gold Re-Roll remains a conditional surplus outlet. No new must-do player
+SBC demonstrated. Free Goal Guardian is an optional eligible-GK check, not an automatic XI
+upgrade. Squad Battles qualification requires World Class wins; no dedicated chase prescribed.
+
+Track weakest-three average and actual performance, using coins as a budget constraint and
+whole-XI average/chemistry as safeguards. A hard meta floor is not worth arbitrary expenditure.
+Current style/floor preferences supersede older printed-rating-only restrictions below;
+include required player, style and manager costs explicitly.
+
+Updated 2026-10-06. Solo play: Squad Battles, objectives, SBCs, Season Pass. Rules: market buys
+for the starting XI are allowed when the chemistry-preserving role-meta improvement justifies
+the price (cost-first; verify PC quotes before buying); full chemistry; no loans in the XI; only
 limited-time SBCs that pass the scorecard; no coins or FC Points on gold-card evolutions. Method:
 [CLUB-PLAYBOOK.md](CLUB-PLAYBOOK.md).
 
-**Club state (FUTBIN import 04.10, 62 cards; full meta table in `sbc/club-meta.md`, private):**
+Cost-first update: keep the owned XI and defer player purchases. Styles are reserved for
+untradeable specials and golds rated 90+ printed overall. The owned wide 4-2-3-1 with a
+German/Bundesliga manager reaches 33/33 and 86.77 modeled average under this policy.
+[Current squad assumptions](../knowledge-private/eafc/OWNED-SPECIAL-STYLE-POLICY-2026-10-04.md).
+Equipped styles and manager inventory remain unknown; preserve existing styles.
+
+**Historical club state (FUTBIN import 04.10, 62 cards; full meta table in `sbc/club-meta.md`, private):**
 Loans: Hazard, Kelly, Dybala, Oberdorf, Yıldız. Rice and van Dijk already used as fodder.
-Weakest starter: the striker (Igor Thiago 72.7, Torres about 81 to 83).
+Spence 83 OTW is now owned, confirmed in the refreshed import. Adam gained additional Season
+Pass levels through Rush; the exact current level is not available in the import. The latest
+private scout compares position-specific three-chemistry scores and complete 33/33 lineups:
+[club scout](../knowledge-private/eafc/CLUB-SCOUT-2026-10-04.md). Earlier meta values below use a
+different scoring basis and should not be compared directly with that report.
 
 **Keep rule:** keep any card, gold or special, at EasySBC meta 84.0 or higher, plus the two best
 GKs and one or two cheap specials. The line rises as the XI improves. Ignore tier letters; the
@@ -32,19 +72,327 @@ quick-sold.
 
 Specials below the line (Anderson, Anyomi, Mito, Lewis-Potter) stay while they start.
 
-## ✅ ASAP checklist (2026-10-04)
+## Historical priorities — account evidence from 5 October
+
+**Adam chose Player Career next.** Level15 and Rush completion remain the latest
+confirmed pass state. Player Career's last captured counter was1/10 match objectives;
+new completions are not yet verified. Check live task rewards, complete multiple
+objectives per highlights game where possible, and check registration after the
+first game. [Saved Season Pass progress](../knowledge-private/eafc/SEASON-PASS-PROGRESS-2026-10-05.md).
+
+**SP efficiency review:** claim any earned UT weekly SP first, then Player Career,
+Manager Live if offered, and Manager Career before match-only SP grinding.
+Career rewards are published totals; time ranges are estimates and fresh counters
+remain unreadable. Saved account evidence already marks Premium level11 SP,
+shared FC weekly and Icon Kit complete. Grounds task/reward details conflict with
+guides and need in-game verification. Do not prescribe these completed rewards
+again or treat rerolls as continuing to award foundation SP.
+[Sorted SP rates and full source audit](../knowledge-private/eafc/SP-PER-MINUTE-2026-10-05.md).
+
+**Gold protection preference updated:** Adam prefers 85+ meta normal golds.
+The older automatic 84+ gameplay keep threshold is superseded. Keep current
+starters below85 until a suitable replacement is available; preserve useful
+84+ printed-rating fodder separately for future SBCs. No new reroll pull reaches
+85 Basic three-chemistry meta. [85+ golds and SP sublist](../knowledge-private/eafc/GOLD-85-AND-SP-SUBLIST-2026-10-05.md).
+
+**Latest confirmation: level 15; Rush objectives finished.** Claim any unlocked
+objective/pass/SBC milestone rewards first, then play the owned squad while
+stacking outstanding daily/weekly tasks and preferred-CAM assists for Meerveld.
+Next pass milestone: level 20, standard 5x83+ reward. World Class remains optional
+under Adam's earlier deferral; its last reported finesse counter needs two more
+qualifying matches. No new must-do player SBC after checking EasySBC's full
+22-group catalogue. Limit rerolls to expendable duplicates; save useful fodder,
+coins and FC Points. EA Web App stalled loading, so fresh personal counters,
+unclaimed rewards and Squad Battles rank were not verified. This completion
+update supersedes earlier instructions to finish more Rush games.
+[Next-session plan](../knowledge-private/eafc/POST-REROLLS-NEXT-SESSION-2026-10-05.md).
+
+**After nine rerolls — latest FUTBIN import 05.10.2026 9:36AM:** 70 cards,
+65 nonloan versions; 16 new unique versions versus the previous import. None
+improves the full-chemistry starting XI under the style policy. New best Basic
+three-chem scores: Chiesa80 83.06, Vicario80 82.80, Fermín85 81.83.
+Revised owned optimum: **4-3-3 (3), 87.33 mean**, retaining known equipped
+special styles, with **Uruguayan/LaLiga manager and Anchor Senß** assumptions.
+Baumann, Valverde and Senß replace Mamardashvili, Szoboszlai and Wirtz;
+Riise moves to CM, Musiala/Coman to LW/RW. Player purchases: zero; manager
+inventory and Senß style not verified. The change uses earlier-owned cards,
+not new reroll starters. [Fresh squad and all new scores](../knowledge-private/eafc/NINE-REROLLS-SQUAD-2026-10-05.md).
+This supersedes the 86.77 wide-4-2-3-1 modeled recommendation below; preserve
+that XI if the required manager/style is unavailable. Rerolls are not proven
+unlimited positive ROI by this outcome.
+
+**Reroll keep list (current rating refresh):** protect one normal-gold copy of
+Wesley80, Sara Däbritz83, Dumfries83, Barrios83, Becho83, Simakan82 and Coman83.
+Use comparable legal-role three-chem Basic/GK Basic scores, not the older default
+catalog scores below. Keep current chemistry-fit GK and one useful backup;
+Ederson82/Lammens82/Mamardashvili83 are viable candidates, not automatic keeps of
+all three. Import ownership after rerolls is not live-verified. Preserve all
+specials/objective cards separately. [Exact scores and limits](../knowledge-private/eafc/GOLD-KEEP-LIST-2026-10-05.md).
+
+**Latest completion confirmed by Adam:** Destined for Glory Challenge3 is now
+completed. Do not recommend or shop for it again. Today's remaining SBC strategy:
+Gold Re-Roll with expendable owned untradeable non-meta cards rated83 or below,
+meeting1,250 Item Score with minimal excess. Use storage duplicates first; protect
+starters, useful depth, specials/objective cards and useful84+ fodder. Stop when
+another submission requires protected inputs or buying fodder. Positive unlimited
+expected ROI remains unproven; the earlier+14.2% is a conditional scenario.
+
+**Latest manual PC candidate optimization:** After checking58 cheap replacement
+cards, the minimum within the checked linked-club pool uses Bihina68 GK,
+Diana Gomes72 CB, Cameirão70 CDM, Engesvik70 CAM, Melgård77/Mullett69 ST,
+with Calafiori/Goretzka/Ruggeri/Aursnes and purchased Djimsiti fixed. PC-index
+remaining purchases3,400; if Lund was bought already, keep her instead of Gomes
+and remaining purchases2,800. Both calculate28chem. Prices are index estimates,
+not live EA auctions or global optimality. Reuse existing purchases; preserve
+protected players. [Minimum candidate and exact lineup](../knowledge-private/eafc/CHALLENGE3-MINIMUM-CANDIDATE-2026-10-05.md).
+
+**Shopping correction from Adam:** Challenge3 Lund actual market price900,
+not550; Djimsiti required purchase despite the older EasySBC owned entry.
+Treat conflicting/stale import ownership as unconfirmed. Revised cash estimate
+4,550 only if Djimsiti cost700 and other reference prices held; actual total
+is unverified. These corrections supersede the draft cash figures below.
+
+**Latest all-SBC review (supersedes the rankings and draft figures below):** EasySBC
+All contains 22 groups: eight completed and fourteen uncompleted. Practical provisional
+order: Gold Re-Roll with expendable owned surplus; Challenge 3 after checking total
+opportunity cost; 83+ only with sufficiently cheap unwanted duplicates. At an explicitly
+hypothetical 75% useful-reward realization, before time/objective bonuses, replacement
+input scenarios give Gold +14.2%, Challenge 3 mixed +8.0%, and 83+ -18.4%. These are
+sensitivity calculations, not measured personal expected ROI. The corrected Challenge 3
+mixed 3-5-2 draft calculates 24 chemistry, with 3,400 cash reference plus 3,450 owned
+replacement-value scenario; actual PC purchases and current ownership are unverified.
+
+Correction: Gold Upgrade awards SIX gold players in a Small Gold Players Pack. Earlier
+two-card valuation and blanket rejection were wrong. Conflicting reward-value sources
+prevent a trustworthy ROI rank; investigate before buying or batching. Bronze Upgrade's
+pack-value source also has a version mismatch. Player SBCs Tarciane/Frattesi/Akliouche/
+Malen have no confirmed expendable owned-only solution or priced personal improvement;
+Olise/Raphinha exceed the imported balance at full reference cost. Preserve the rule:
+no market purchases for streamlined Item Score SBCs. Live EA storage/objective counters
+and executable PC listings remain unverified. No cards bought or submitted.
+[Complete current ranking and assumptions](../knowledge-private/eafc/SBC-VALUE-RANKING-2026-10-05.md).
+
+**Newest Challenge3/market action:** Generated a draft in EasySBC; rejected the first
+version that consumed Coman/Simakan, then excluded starters/reward cards and prioritized
+storage duplicates. Club+Market quote~3.1k cash+3.9k owned inputs; cheapest all-Silver
+alternative~5.35k UI/~6.4k API reference. Independent placement repair yields25chem;
+use the exact corrected roster in the linked report, not a blind transfer of the vendor
+layout (calculated21chem). Final EA requirements and actual PC purchases remain unverified.
+FUTBIN blocked individual club-price requests. No cards bought or SBC submitted.
+Gold remains the <=83 surplus default;83+ only for expendable84 duplicates. Current PC
+index examples imply Gold2.3k/+52.2% proxy and83+2.75k/+8.8% proxy;75% realization
+gives+14.2%/-18.4%. No verified sure-profit investment:84 bids<=750 are conditional
+small flips against current850 references;850 sale nets~58,950~153 after tax. No bulk
+purchase recommended. [Corrected roster and evidence](../knowledge-private/eafc/CHALLENGE3-AND-MARKET-2026-10-05.md).
+
+**Newest numerical SBC comparison:** consistent refreshed individual pack-page proxies
+give DFG Challenge 3 input5,600/reward9,861/modelROI+76.1%; Gold Re-Roll
+2,150/3,501/+62.8%; 83+2,500/2,993/+19.7%. At75% reward-value realization,
+the modeled ROIs are +32.1%, +22.1%, and -10.2%. These supersede cached earlier
+valuation numbers for this comparison; they are unvalidated third-party proxies,
+not actual profit or verified expected pack ROI. Cheap suitable duplicates only;
+DFG is conditional, Gold is repeatable, and preserve useful higher-rated fodder.
+No personal storage inventory or milestone bonus assumed.
+[Numerical comparison](../knowledge-private/eafc/THREE-SBC-ROI-2026-10-05.md).
+
+**Newest SBC recheck:** EasySBC All view confirms Intro to SBCs, Intro to Upgrade SBCs,
+Intro to Streamlined, Intro to Player SBCs, League/Nation Advanced, Marquee Matchups,
+TOTW Upgrade and Groß are completed in its tracker. Do not recommend those again.
+83+ Upgrade is tracked available (2,500 Item Score, roughly 2.5k reference input value);
+consider unwanted stored duplicates first. New Destined for Glory Challenge 3 costs
+roughly 5–5.6k reference value for an untradeable Mixed Players Pack: conditional on
+cheap expendable inputs, not established profitable at full market cost. Gold Re-Roll
+remains the repeatable low-rated surplus outlet. Save higher-rated useful fodder for
+a clear upgrade. Raphinha89 POTM is listed 91.3 meta, ~1.18m equivalent coins and
+1,300,000 Item Score; defer. Olise ~633k also fails the current cost-first budget.
+EasySBC's older imported 15,457 fodder Item Score does not include a verified separate
+SBC storage inventory. No fresh EA storage/objective counters inspected or account
+mutations performed. [Recheck evidence](../knowledge-private/eafc/SBC-RECHECK-2026-10-05.md).
+
+**Newest post-pack inspection:** Helium restored; read fresh FUTBIN import05.10.2026
+6:43AM and85 listed player items. StartingXI unchanged. Checked33normalcard API responses
+and optimized69matched nonloan versions across29formations at33chem with the existing
+German/Bundesliga manager, preserving XI styles and using Basic on bench. No meaningful
+free swap found; BaumannGK85.01 vsMamardashvili84.98 is negligible. Apply/testLacroix
+Defender/Defend,SimakanDefender/Defend,RiiseDeep-LyingPlaymaker/Defend if still pending.
+SzoboszlaiFullback/Defend is optional: loses currentAttackingWingbackRole+, so higher role
+model score alone is insufficient. No stat buffs or win-rate improvement claimed. No
+account/tactics mutations performed. Packs opened andStrikers finished per Adam; no new
+reward/objective counters inferred. [Post-pack report](../knowledge-private/eafc/POST-PACKS-CLUB-2026-10-05.md).
+
+**Latest level15 decision/progress:** Adam reports the last Strikers game finished.
+Remove the repeated last-win recommendation; claims/group completion/SP are not freshly
+inspected. Level15 offers a CHOICE of Lee Kang In83OTW OR7x82+, correcting earlier
+"plus" wording. Recommend7x82+: exactEasySBCLeeCAM83.75Basic/84.33Artist at3chem,
+RM/RW80.70Basic/81.48Catalyst; Item Score513. Seven normal82s would total2,380score.
+No guaranteed meta upgrade, cash value or pack EV claimed. See
+[choice calculation](../knowledge-private/eafc/LEE-KANG-IN-CHOICE-2026-10-05.md).
+
+**Latest spending rule from Adam:** he is playing the last Strikers game now; completion
+is not yet confirmed. For gem/Item Score streamlined SBCs, use only owned untradeable
+non-meta fodder; do not buy inputs. Buying players to meet traditional SBC requirements
+is acceptable when the SBC is worthwhile, not an instruction to purchase automatically.
+The three83s plus bronze route is the cheapest published market recipe, not necessarily
+the best use of his owned untradeables. Compare sacrificed alternative-use value against
+Item Score, protect useful depth/objective cards, and minimize surplus score. Zero cash
+spend does not imply zero economic cost or establish positive expected pack ROI.
+
+**Newest progress from Adam:** many Rush objectives completed; Strikers Only needs one
+more event win. Finish that before rerolls: Win 5 gives 4x82+ and 150 SP; if Play 1 and
+15,000 points are complete, group completion adds 4x83+ and 200 SP. Do not keep recommending
+previously verified 9/10 weekly play or old Season Pass distance as current counters.
+Claim/open newly earned objective and pass rewards, assess the new cards, then recycle
+genuinely expendable untradeables near an unclaimed SBC milestone. Cheapest published
+Gold route remains 3x83 (410 score each) plus a 20-score bronze, about 2,150 equivalent
+input value. This is a public estimate, not a live PC listing or owned-input optimum.
+No bulk input purchases recommended on the unvalidated 3,568 pack-value model alone.
+
+**Latest completion/ROI update:** Adam confirmed Intro to Streamlined and League/Nation
+Advanced are complete. Gold Re-Roll is a bounded surplus-untradeable recycler, especially
+near the next unclaimed SBC milestone; non-meta cards are not automatically expendable.
+Verify one full completion increments the objective before batching. Personal milestone
+counter is unknown while Helium is disconnected; public objectives have no expiry, so
+do not rush 50/100/250 completions. Only count newly unlocked rewards in marginal ROI.
+The +66% figure is an external reward-value model for the cheapest recipe, not proven
+personal expected return. Preserve useful cards and coins; then pursue Rush overlaps.
+
+**Latest request: SBCs first, then Rush only.** [Calculated SBC ROI](../knowledge-private/eafc/SBC-ROI-2026-10-05.md)
+adds Gold Re-Roll, previously omitted: public PC estimate2,150 and external reward proxy3,568
+give a conditional model+66% ROI;83+2,600/3,132 gives+20.5%. These are unvalidated reward-value
+models for untradeable packs, not sellable coin profits. At75% reward realization, Gold
+models+24.5%,83+models-9.7%. Consider Gold with verified unwanted duplicates first; no
+unlimited coin grind. World Class deferred, market buys optional, preserve useful cards.
+
+**Latest steering:** Adam is deferring World Class matches until he is happier with the
+squad. Keep Rush/daily reward overlaps first and player purchases optional. At the last
+verified capture, Daily reset was about 14 hours away, Weekly Rush about 1 day 14 hours,
+and Strikers Only about 2 days 14–15 hours. Expiry alone does not justify a poor-value SBC.
+For the 12,950 transfer bundle, resale at unchanged prices loses about 648 coins to 5%
+seller tax; 10% lower resale prices lose about 1,878 in total, including tax. Price movement
+is uncertain and tax is charged on sales, not purchases. No current optional pack SBC has
+verified positive expected coin profit; 83+ is duplicate recycling only, not mandatory.
+New live browser read failed due to a dropped Helium connection. Public SBC catalogs were
+refreshed; do not treat their countdowns or estimates as newly verified account counters.
+
+**Newest across-the-club plan:** [today's verified plan](../knowledge-private/eafc/TODAY-OPTIMAL-PLAN-2026-10-05.md)
+supersedes earlier transfer-preview and daily-counter assumptions. Daily objectives have
+refreshed to 0/2 (30 SP total). The independently checked Kobel + Schlotterbeck + exact
+Bayer/Bundesliga Diaby bundle costs 12,950 at today's PC source quotes, preserves the
+current formation/manager and 33/33, and models 88.17 average versus 86.77 best-role owned.
+No new styles required. Earn/open nearby rewards first, then reassess before buying.
+The solver covered 18 verified owned starters/bench cards and a restricted market pool,
+not all 66 imported items or every market card. No account changes were performed.
+
+This section supersedes every historical checklist below. The fresh EasySBC club import and
+EA account were read successfully in Helium; the earlier connection problem is resolved.
+[Private daily scout and evidence](../knowledge-private/eafc/DAILY-SCOUT-2026-10-05.md).
+The import has 66 player items, including duplicates. Active owned A Team is 33/33 chemistry.
+EasySBC's recommended squads were still 14 hours old; no new exhaustive squad optimization
+was run. Keep the owned XI under the cost-first policy.
+
+**Latest preference update:** S tier and 90+ are preferred, not mandatory. Cheaper cards below
+that level qualify when their useful gain over owned alternatives justifies the full cost and
+preserves chemistry. Protect XI, useful depth and objective cards; the historical fodder/keep
+table above is not automatic permission to submit them. Market buys use Basic under the current
+style policy. [Today's Moneyball shortlist and questbook](../knowledge-private/eafc/MONEYBALL-QUESTBOOK-2026-10-05.md)
+contains refreshed EasySBC meta and explicit PC price-source quotes, with limitations.
+
+**Latest price refresh:** the [ranked coins/meta index](../knowledge-private/eafc/COINS-PER-META-INDEX-2026-10-05.md)
+refreshes 63 versions from the prior 404-card scouting pool. Its PC source quotes supersede
+earlier same-day shortlist prices: Ibañez 3,500, Bremer 5,400, Kobel 6,300. The index uses
+Basic/GK Basic at three chemistry and has no 90+/S cutoff; it is not an exhaustive all-game
+bronze/silver/Evolution ranking or a verified EA buy-now listing read.
+
+**Latest metric clarification:** rank market/SBC players by coins per usable meta point;
+objective players by remaining minutes per usable meta point. Lower is better. Keep those
+two units separate. Full chemistry and a useful role remain checks before spending. Nearby
+pack/SP objectives are evaluated by verified rewards per remaining time, not invented meta
+values for unknown pack contents. Today's vital few remain the one Rush overlap, the two
+remaining World Class finesse matches with CAM assists, and a cheap full-chemistry transfer
+preview only if a starting position improves. Sano/Diaby's low cost/meta makes them scouting
+finds, not reasons to buy redundant depth.
+
+**Active squad inspection:** all eleven existing Player Bios and assigned roles read in EA.
+[Weakness report](../knowledge-private/eafc/ACTIVE-SQUAD-WEAKNESSES-2026-10-05.md) uses actual
+equipped styles and three chemistry. Before spending, consider Defender for both CBs,
+Deep-Lying Playmaker for Riise, and Fullback for Szoboszlai if those behaviors suit the tactics.
+These score better in their respective EasySBC role models; changing roles does not create an
+attribute buff or guarantee performance gains. After accounting for best roles at the same
+positions/styles, the weakest slots are Coman RM 83.88, Simakan CB 84.02, Mamardashvili GK 84.98
+and Szoboszlai RB 85.17. Lacroix is a strong Defender at 91.76 and is not a replacement priority.
+No tactical, player or style changes were made.
+
+- [ ] **Play one match in Destined for Glory: Strikers Only Flash Rush.** New task gives
+      2x82+. Weekly UT Play10 is still 9/10; Rush completes it for 1,000 objective SP,
+      reaching level 14. Weekly Rush is 8,100: 1,900 more points unlock 2x78+, conditional
+      on points earned. Event expires in two days 15 hours; weekly Rush resets sooner.
+- [ ] **Finish two Savio World Class finesse games**, two finesse goals in EACH. Normal
+      squad: Spanish-assist, Premier League goal and win tasks are already complete.
+      Try three more assists using a preferred-position CAM for Meerveld's 4x80+ pack
+      at the same time; Wirtz/Musiala are owned options. This task accepts any FUT mode.
+- [ ] **Collect unlocked pass rewards and reassess level 15.** At capture: level 13,
+      13,523 SP; 477 to 14 and 1,477 to 15. The weekly's 1,000 SP leaves 477 to 15 before
+      match SP. Level 15 free choice: Lee Kang In 83 OTW OR 7x82+; prefer the pack.
+- [ ] **Continue Strikers Only only if the remaining grind is worthwhile.** Five event
+      wins give 4x82+ and 150 SP; 15K Rush points give an 83+ pick; completing all three
+      gives 4x83+ and 200 SP. Five matches do not guarantee five wins or enough points.
+- [ ] **83+ Upgrade optional with genuine surplus only.** Today's estimate 2.5K,
+      2,500 input Item Score, repeatable one, refresh 15 hours, expiry one day. No coin
+      buying for this lottery; an 83+ overall pack is not a 90+ meta guarantee.
+
+**Optional transfer research:** refreshed PC quotes around 09:50 Singapore: Davies 1,700
+(LB Basic 89.50), Ibañez 3,100 (CB Basic 90.08), Kobel 5,900 (GK Basic 93.91), Bremer 5,700
+(CB Basic 89.66), Schlotterbeck 6,000 (CB Basic 88.41). All scores assume three chemistry.
+Kobel/Schlotterbeck are a useful Dortmund-link pair to preview; Davies has Bundesliga/Bayern
+links; Bremer supports a Serie A route around Spence. No isolated buy is assumed to preserve
+33 chemistry. These are source quotes, not verified active EA buy-now listings; no purchases.
+
+**Skip/defer:** Tarciane 84 DFG is today's new female player SBC: 85.5/B+ default meta,
+87.43 at three chemistry on Basic, 89.85 with Shadow, approximately 17–18K input cost.
+The relaxed threshold makes her eligible for consideration, but her cost/chemistry fit is weak
+relative to cheaper tradeable CBs and owned alternatives. Do not reject solely for being below
+90; defer because no meaningful club improvement has been established. DFG Challenge 3 costs
+about 5.3K for an untradeable Mixed Players Pack with only four golds; spare inputs only.
+Raphinha 91.3/S is about 1.18M; Olise 90.3/A+ about 633K. Neither fits current cost control.
+SBC estimates are not verified PC buy-now totals. Marquee Matchups and TOTW Upgrade completed.
+
+**Park Exhibition Diomande:** 0/4 completions, current Weekly Play 2/9, four days 15 hours
+to reset. Only current plus two further seven-day windows remain before season expiry,
+so the final four-completion reward is unattainable under that schedule. Value partial
+milestones separately. Savio Legendary remains conditional on enjoyment/retries.
+
+**Other refreshed context:** Meerveld needs at least four more successful matches for
+the full group (Dutch starter wins 0/4), plus Dutch goals and Eredivisie score/assist tasks;
+do not weaken the XI to chase an unverified improvement. Player Career match objectives
+1/10; Manager Career Play3 and Play5 both 1 complete. Today's full task-SP details were
+not read, and Manager Live availability is unverified. Daily objectives 2/2, not marked
+Claimed in today's summary; Icon Home Kit claimed. Squad Battles rank/countable matches
+remaining are unverified. Grounds currency is separate from FUT coins.
+
+Sources checked 5 October:
+[Tarciane](https://www.easysbc.io/streamline-sbc/tarciane/37),
+[Strikers Only](https://futmind.com/objectives/118/destined-for-glory:-strikers-only),
+[Meerveld](https://futmind.com/objectives/120/squad-foundations:-ringo-meerveld),
+[DFG Challenge 3](https://www.fut.gg/sbc/challenges/27-27-destined-for-glory-challenge-3/).
+
+## Earlier ASAP checklist (superseded by priority override)
 
 **Now**
+- [ ] Assemble the chosen 33/33 squad after checking in-game chemistry and current buy-now
+      listings. [PC-priced formation comparison](../knowledge-private/eafc/PC-PRICED-SQUAD-2026-10-04.md)
+      includes a Spanish starter and the Savio finesse/PL-scoring plan; online source quotes
+      are several hours old, and manager/style costs are additional.
 - [ ] TOTW Upgrade (about 11.8K, expires about 9 October): fodder from below the line; check the
       squad before submitting. Median pull about 12K untradeable value, about 1 in 4 is 100K+.
-- [ ] Player Career, 1,250 SP (toward level 12, Spence)
+- [ ] Player Career, 1,250 SP (toward the next Season Pass rewards; Spence already owned)
 - [ ] Weekly UT: buy 10 and list 10 cheap bronzes
 - [ ] Savio World Class (2 finesse goals in each of 3 matches, Spanish player in the XI), then
       Legendary (win 4, score 5)
 - [ ] After 15:00 Singapore time: Squad Battles to the 850 SP daily cap
 
 **This week**
-- [ ] Season Pass level 12: Spence (LB, 89.0) into the XI; raise the keep line to about 85
+- [x] Season Pass Spence acquired: 83 OTW, confirmed in the club. Starting him depends on
+      chemistry links; his current three-chemistry Fullback scores are RB 92.35 / LB 91.35.
 - [ ] Manager Live 1,000, Manager Career 1,200, The Grounds 1,000
 - [ ] Gauntlet and Rush in the evenings
 - [ ] Gallery sets toward Valencia (500 tokens)

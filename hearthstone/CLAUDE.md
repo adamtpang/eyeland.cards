@@ -24,6 +24,12 @@ scoping a future archetype beyond Rafaamlock. Both raw/full JSON files are
 gitignored (personal data). If collection.md looks stale, ask Adam to
 re-fetch `collection-raw.json` rather than editing checkboxes by hand.
 
+## Collection caveat (2026-11-04)
+
+Adam dusted his nerfed 37.0.2 cards the night of 2026-11-03. HSReplay hadn't
+synced it yet. Read `DUSTED-2026-11-03.md` and treat those cards as not owned,
+even though `collection-full.json` still lists them.
+
 ## Home
 
 This is the Hearthstone-tooling arm of the **eyeland.cards** game project
