@@ -1,6 +1,6 @@
 """Daily FC 27 Ultimate Team check: what is new, what expires soon, which new players clear the 90 bar.
 
-  python fifa_check.py            EasySBC SBC sets + fut.gg objective campaigns (needs the Helium CDP bridge)
+  python fifa_check.py            EasySBC SBC sets + fut.gg objectives: campaigns, seasonal, live events (needs the Helium CDP bridge)
   python fifa_check.py --no-browser   EasySBC only
 
 Saves dated snapshots to knowledge-private/eafc/daily-check/ and diffs against the newest earlier snapshot.
@@ -17,6 +17,7 @@ import urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "..", "..", "knowledge-private", "eafc", "daily-check")
 API = "https://api-fc27.easysbc.io/"
+ROTATING = re.compile(r"weekly|daily")  # objective groups whose tasks change under the same fut.gg slug
 BAR = 90.0  # Adam's rule: only 90+ max meta (3 chem, best role and style) players are worth chasing
 
 
@@ -30,7 +31,12 @@ def max_meta(rid):
         p = easy(f"players/{rid}")
     except Exception:  # noqa: BLE001
         return None, None
-    best = max((m for m in p.get("metaRatings", []) if m["chemistry"] == 3), key=lambda m: m["metaRating"], default=None)
+    global _ROLES
+    if "_ROLES" not in globals():
+        _ROLES = {r["id"]: r for r in easy("base-data")["playerRoles"]}
+    # only roles at positions the card can actually play (Dec 4: unfiltered max overstated Cherki 88.3 as 92.48)
+    ok = lambda m: m["playerRoleId"] in _ROLES and set(_ROLES[m["playerRoleId"]].get("eligiblePositions", [_ROLES[m["playerRoleId"]]["position"]])) & set(p.get("possiblePositions", []))
+    best = max((m for m in p.get("metaRatings", []) if m["chemistry"] == 3 and ok(m)), key=lambda m: m["metaRating"], default=None)
     return p, best and round(best["metaRating"], 2)
 
 
@@ -51,7 +57,8 @@ def _futgg_campaigns(cdp):
     try:
         cdp.call("Page.navigate", {"url": "https://www.fut.gg/objectives/"}, sid, timeout=30)
         time.sleep(8)
-        links = cdp.evaluate(sid, r'Array.from(document.links).map(a=>a.href).filter(h=>h.includes("/objectives/campaigns/")).join(" ")', False) or ""
+        # Campaigns plus the Seasonal and Live Events tabs (kit chains, weekly and seasonal SP tracks live there).
+        links = cdp.evaluate(sid, r'Array.from(document.links).map(a=>a.href).filter(h=>/\/objectives\/(campaigns|seasonal|live-events)\//.test(h)).join(" ")', False) or ""
         out = {}
         for url in dict.fromkeys(links.split()):
             slug = url.rstrip("/").split("/")[-1]
@@ -92,7 +99,7 @@ def main():
                              "end": s.get("endTime"), "reward": reward.get("type")}
         left = (s["endTime"] - time.time()) / 3600 if s.get("endTime") else None
         if sid not in old["sets"]:
-            row = f"- **{s['name']}** ({s.get('categoryName')}), about {s.get('pcPrice') or '?':,} PC"
+            row = f"- **{s['name']}** ({s.get('categoryName')}), about {format(s['pcPrice'], ',') if s.get('pcPrice') else '?'} PC"
             if reward.get("type") == "player" and reward.get("resourceId"):
                 p, meta = max_meta(reward["resourceId"])
                 if p:
@@ -114,21 +121,26 @@ def main():
             camps, read, tid = futgg_campaigns()
             import cdp
             try:
-                fresh = [k for k in camps if k not in old.get("campaigns", {})]
+                seen = old.get("campaigns", {})
+                # Weekly and daily groups keep one slug while their tasks rotate, so re-read those every run.
+                fresh = [k for k in camps if k not in seen or ROTATING.search(k)]
                 for k in camps:
-                    snap["campaigns"][k] = old.get("campaigns", {}).get(k, camps[k])
+                    snap["campaigns"][k] = seen.get(k, camps[k])
                 rows = []
                 for k in fresh:
                     detail = read(camps[k]["url"])
                     snap["campaigns"][k] = {"url": camps[k]["url"], "detail": detail}
+                    if k in seen and [l for l in detail if len(l) > 40] == [l for l in seen[k].get("detail", []) if len(l) > 40]:
+                        continue  # same tasks as last check
                     rewards = [l for l in detail if re.search(r"Tokens|SP$|Pack|Badge", l)]
                     tasks = [l for l in detail if len(l) > 40][:6]
                     rows.append(f"- **{k.split('-', 1)[-1].replace('-', ' ').title()}**: " + ", ".join(dict.fromkeys(rewards[:6])))
                     rows += [f"  - {t}" for t in tasks]
-                lines += ["", "## New objective campaigns (fut.gg)"] + (rows or ["- none"])
+                lines += ["", "## New or changed objectives (fut.gg campaigns, seasonal, live events)"] + (rows or ["- none"])
             finally:
                 cdp.call("Target.closeTarget", {"targetId": tid})
         except Exception as e:  # noqa: BLE001
+            snap["campaigns"] = old.get("campaigns", {})  # keep the last good read so the next diff is not all "new"
             lines += ["", f"## Objectives\n- not checked: {e.__class__.__name__}. Start the CDP bridge or read fut.gg/objectives by hand."]
 
     json.dump(snap, open(os.path.join(OUT, f"{stamp}.json"), "w", encoding="utf8"), ensure_ascii=False, indent=1)

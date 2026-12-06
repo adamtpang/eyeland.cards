@@ -10,7 +10,7 @@ Weekly sets reset on Thursdays.
 | 9 | Mika Mármol (CB, meta 85.2 at CB) | Claimed |
 | 11 | 2,500 SP back | Free level and a half |
 | **12** | **Djed Spence (LB, meta 89.0, A+)** | Replaces Lewis-Potter (81.2) |
-| 15 | Lee Kang In + 7x 82+ pack | Fodder |
+| 15 (Standard) | Lee Kang In OR 7x82+ pack | Prefer pack; Lee best CAM meta84.33 at3chem with Artist, checked5Oct |
 | 22 | Adeyemi (RM, 85.4) | Depth |
 | 25 | 2,500 SP back | |
 | **30** | **Yan Diomande (RW, 87.3, A)** | Fills the RW gap |

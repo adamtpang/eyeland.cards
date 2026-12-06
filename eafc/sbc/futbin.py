@@ -26,6 +26,9 @@ JSON.stringify(Array.from(document.querySelectorAll('tr')).map(r => {
     rating: parseInt(txt('.table-rating')) || 0,
     pos: txt('.table-pos').replace(/\+\+/g, '').split(/[\s,]+/).filter(Boolean),
     nation: t('Nation'), league: t('League'), club: t('Club'),
+    // EA resource id from the card image (players/<id>.png or players/p<id>.png): matches EasySBC resourceId
+    rid: (s => { const m = s.match(/\/players\/p?(\d+)\.png/); return m ? parseInt(m[1]) : null; })(
+      Array.from(r.querySelectorAll('img')).map(i => i.getAttribute('src') || '').find(s => /\/players\/p?\d+\.png/.test(s)) || ''),
     price: (t => { const m = t.replace(/,/g, '').match(/([0-9.]+)\s*([KM]?)/i);
       return m ? Math.round(parseFloat(m[1]) * ({k: 1e3, m: 1e6}[m[2].toLowerCase()] || 1)) : 0; })(txt('td.platform-pc-only .price')),
   };

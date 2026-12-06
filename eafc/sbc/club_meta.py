@@ -13,9 +13,9 @@ import time
 import cdp
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-CARD = re.compile(r"(?:([\d,]+|-) )?(\d{2}) (GK|CB|LB|RB|CDM|CM|CAM|RM|LM|RW|LW|ST) \d \d (.+?) "
+CARD = re.compile(r"(?:([\d,]+|-) )?(\d{2}) (GK|CB|LB|RB|CDM|CM|CAM|RM|LM|RW|LW|ST) (?:\S+ )?\d \d (.+?) "
                   r"(?:PAC|DIV) (\d+) (?:SHO|HAN) (\d+) (?:PAS|KIC) (\d+) (?:DRI|REF) (\d+) (?:DEF|SPD) (\d+) "
-                  r"(?:PHY|POS) (\d+) +(\d{2}\.\d)(?: +(S|A\+|A|B\+|B|C\+|C|D))?")
+                  r"(?:PHY|POS) (\d+) (?:(?:(?!PAC|DIV).)*? WF \d (?:(?!PAC|DIV).)*?)?(\d{2}\.\d)(?: +(S|A\+|A|B\+|B|C\+|C|D))?")
 FACE = {"pac": "div", "sho": "han", "pas": "kic", "dri": "ref", "def": "spd", "phy": "pos"}
 
 
@@ -64,10 +64,11 @@ def lookup(sid, p):
 
 def main():
     club = json.load(open(os.path.join(HERE, "club_futbin.json"), encoding="utf-8"))
-    tid = cdp.call("Target.createTarget", {"url": "https://www.easysbc.io/players?sort=meta-rating",
-                                           "background": True})["targetId"]
+    # Opening the tab straight on EasySBC can hang createTarget, so open blank and navigate.
+    tid = cdp.call("Target.createTarget", {"url": "about:blank", "background": True}, timeout=20)["targetId"]
     sid = cdp.attach(tid)
-    time.sleep(8)
+    cdp.call("Page.navigate", {"url": "https://www.easysbc.io/players?sort=meta-rating"}, sid, timeout=30)
+    time.sleep(12)
     out = []
     try:
         for p in club["players"]:
