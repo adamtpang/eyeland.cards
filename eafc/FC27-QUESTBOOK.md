@@ -1,5 +1,92 @@
 # FC 27 Solo Speedrun Questbook
 
+Updated 2026-10-04. Solo play: Squad Battles, objectives, SBCs, Season Pass. Rules: no buying
+players to play with, only SBC or objective fodder; full chemistry; no loans in the XI; only
+limited-time SBCs that pass the scorecard; no coins or FC Points on gold-card evolutions. Method:
+[CLUB-PLAYBOOK.md](CLUB-PLAYBOOK.md).
+
+**Club state (FUTBIN import 04.10, 62 cards; full meta table in `sbc/club-meta.md`, private):**
+Loans: Hazard, Kelly, Dybala, Oberdorf, Yıldız. Rice and van Dijk already used as fodder.
+Weakest starter: the striker (Igor Thiago 72.7, Torres about 81 to 83).
+
+**Keep rule:** keep any card, gold or special, at EasySBC meta 84.0 or higher, plus the two best
+GKs and one or two cheap specials. The line rises as the XI improves. Ignore tier letters; the
+number decides. Everything else is SBC fodder, used only in SBCs that pass the scorecard, never
+quick-sold.
+
+| Keep | Meta | Card |
+|---|---|---|
+| Valverde | 91.6 | gold |
+| Lacroix | 87.5 | OTW |
+| Riise | 87.2 | Icon |
+| Mármol | 87.0 | OTW |
+| Groß | 86.1 | PL POTM |
+| Musiala | 86.1 | gold |
+| Falcone (GK) | 85.0 | gold |
+| Wesley | 84.6 | gold |
+| Sterling | 84.4 | TOTW |
+| Szoboszlai | 84.4 | gold |
+| Baltimore | 84.0 | gold |
+| Ederson (GK) | 83.0 | gold, second GK |
+| Corona, Espinoza | | Squad Foundations, kept for "special item" requirements |
+
+Specials below the line (Anderson, Anyomi, Mito, Lewis-Potter) stay while they start.
+
+## ✅ ASAP checklist (2026-10-04)
+
+**Now**
+- [ ] TOTW Upgrade (about 11.8K, expires about 9 October): fodder from below the line; check the
+      squad before submitting. Median pull about 12K untradeable value, about 1 in 4 is 100K+.
+- [ ] Player Career, 1,250 SP (toward level 12, Spence)
+- [ ] Weekly UT: buy 10 and list 10 cheap bronzes
+- [ ] Savio World Class (2 finesse goals in each of 3 matches, Spanish player in the XI), then
+      Legendary (win 4, score 5)
+- [ ] After 15:00 Singapore time: Squad Battles to the 850 SP daily cap
+
+**This week**
+- [ ] Season Pass level 12: Spence (LB, 89.0) into the XI; raise the keep line to about 85
+- [ ] Manager Live 1,000, Manager Career 1,200, The Grounds 1,000
+- [ ] Gauntlet and Rush in the evenings
+- [ ] Gallery sets toward Valencia (500 tokens)
+- [ ] After each Friday 1am drop: ask Claude to score the new SBCs
+
+**By 22 October**
+- [ ] Season Pass level 30: Yan Diomandé (RW, 87.3)
+
+**Every Sunday**
+- [ ] Re-import on FUTBIN, then run `python eafc/sbc/club_report.py` and
+      `python eafc/sbc/club_meta.py`; review the keep line
+
+**Skip (scored 2026-10-03/04):** Raphinha, Olise, Malen, Akliouche, Frattesi, Veiga, 2x 79+,
+83+ Upgrade. Re-rolls only with junk cards.
+
+## ▶️ Earlier run (2026-10-02, superseded where it conflicts)
+1. [ ] **Savio, World Class:** 2 finesse goals per match (R1 + Circle, low power, far post, from
+   an angle inside the box, easiest difficulty allowed). Start one Spanish (Torres) and one
+   Premier League player.
+2. [ ] **Savio, Legendary:** win 4, score 5. Unlocks OTW Savio (83, about 25,000 coins and about
+   2,000 SP across the set).
+3. [x] ~~Roles++ evolutions on golds~~: dropped 2026-10-03, no evos on gold cards.
+4. [ ] **Finish the evolution already in progress.**
+5. [ ] **Ultimate Team matches to the 850 SP daily cap** (Squad Battles counts).
+6. [ ] **Season Pass weeklies:** Player Career 1,250, Manager Live 1,000, Manager Career 1,200,
+   The Grounds 1,000.
+7. [ ] **After 1am Singapore time:** check the Premier League POTM (Kostoulas is nominated) and
+   the Destined for Glory Team 2 SBCs. Score them before spending.
+
+## 💡 Tips worth keeping (2026-10-02)
+- **Score-based SBCs save partial progress.** Feed spare untradeable duplicates into one over
+  days instead of buying fodder. A wanted card with a long deadline (Olise POTM, 27 days) can be
+  chipped away at this way. Duplicates count. (FUT.GG, EA, EasySBC news)
+- **84s give the best item score per coin.** Keep untradeable 84s.
+- **Fodder rises when a big SBC drops and dips in quiet periods.** Buy fodder in the dip.
+- **Never buy the single cheapest card on a FUTBIN list.** Everyone else is buying it. Search
+  in-game with filters and a price cap.
+
+---
+
+## Earlier (2026-09-26)
+
 Updated 2026-09-26. Solo play only: Squad Battles, Moments, Rush, Career, The Grounds. No Rivals or Champions unless chosen.
 
 **Club state:** EA Play Pro active (Season 1 Premium Pass, ICON pick, 2,000 FC Points so far). 110k+ coins. Squad Battles 16/16 this week. Transfer market unlocks the morning of 2026-09-27.
@@ -11,7 +98,7 @@ Updated 2026-09-26. Solo play only: Squad Battles, Moments, Rush, Career, The Gr
 
 **Current bottleneck (2026-09-27):** the Ultimate Team squad is weak, with no goalkeeper, because gold players kept going into SBCs. World Class Savio is parked until a real starting XI is bought.
 
-## ▶️ Today's run, in order
+### Run, 2026-09-26
 1. [ ] **Manager Live** (~25 min, 1,000 SP): no squad needed
 2. [ ] **Manager Career** (~40 min, 1,200 SP): no squad needed
 3. [ ] **Market opens:** sell tradeables you won't start, then buy a gold GK first and fill the XI (see Act 5)
